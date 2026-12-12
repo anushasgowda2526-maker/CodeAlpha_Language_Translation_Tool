@@ -1,0 +1,6 @@
+{
+  "name": "LinguaPro",
+  "description": "Intelligent multilingual translation platform with tone control, contextual alternatives, saved phrasebook, language library, and translation history.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
